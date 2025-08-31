@@ -1,0 +1,337 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #003C43;
+
+    overflow: hidden;
+}
+
+.nav-list {
+    list-style-type: none;
+    margin: 0;
+    padding:0;
+    display:flex;
+
+    padding-left: 350px; 
+}
+
+.nav-item {
+    float: left;
+}
+
+.nav-item a, .dropbtn {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.nav-item a:hover, .dropdown:hover .dropbtn {
+    background-color: #135D66;
+}
+
+.dropdown {
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9fefe;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #177870;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.logo{
+     position:absolute;
+     height:auto;
+     left:0px;
+     width:200px;
+}
+.title{
+     text-align:center;
+     font-size:36px;
+     font-family:'Franklin Gothic Medium';
+     height: 70px;
+     width: 1100px;
+}
+.float{
+     DISPLAY:flex;
+}
+.text{
+     position:absolute;
+     height: 500px;
+     width:700px;
+     left: 20px;
+     font: size 25px;px;
+     font-family:Arial Bold;
+     background-color: #003C43;
+     color:white;
+     padding:30px;
+     display:inline;
+
+     
+}
+.img{
+     position: absolute;
+     display:inline;
+     height:1000;
+     width:200;
+     padding-left: 800px;
+
+}
+.flex-container{
+     
+     margin-top:50px;
+     position:static;
+     display:flex;
+     
+     background-color: #135D66;
+     height:auto;
+     width:100%;
+}
+.heading{
+    height: auto;
+    width: 1000px;
+    font-family: Georgia;
+    font-size: xx-large;
+    align-content: center;
+    padding-left: 100px;
+}
+.call{
+    height:100px;
+    width:1485px;
+    background-color: rgb(195, 1, 1);
+    align-content: center;
+    padding-left: 50px;
+}
+.warmline{
+    height:200px;
+    width: 800px;
+    align-content:center;
+    padding-left:10px;
+}
+.helpline{
+    height:auto;
+    width: 1200px;
+    padding-left: 20px;
+}
+.aboutus{
+    height:auto;
+    width:800px;
+    padding-left: 20px;
+    transition:width 2s;
+}
+
+.head{
+height:auto;
+width:1000px;
+align-content: center;
+font-size: larger;
+}
+.yt1{
+    height: 500px;
+    width: 800px;
+    padding:30px 50px;
+    align-self: center;
+}
+.story{
+    height: 1000px;
+    width: 1000px;
+    padding-left: 100px;
+    font-family:Georgia;
+     
+}
+p{
+    font-size:  22px;
+}
+.ADHD{
+    align-content: center;
+    padding-left: 50Px;
+}
+
+.a1{
+    height: auto;
+    width: 700px;
+    padding-left: 30px;
+}
+.a2{
+    height:auto;
+    width: 700px;
+    padding-left: 30px;
+}
+LI{
+    font-size: 22PX;
+}
+
+img {
+    /* Make images responsive */
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto; /* center the image */
+    padding: 10px; 
+    border-radius: 5px; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* add a subtle shadow */
+  }
+  .image-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  
+  
+  .image-left {
+    float: left;
+    margin: 10px;
+  }
+  
+  .image-right {
+    float: right;
+    margin: 10px;
+  }
+  .aboutus-page {
+    background-image: url('about\ us\ i.jpg');
+    background-size: cover;
+    background-position: left;
+    height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #f0f0f0;
+    border:1px;
+    padding:20px;
+    color: #ffffff; /* or simply "white" */
+}
+.anxiety-page {
+    background-image: url('anxiety\ background.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #f0f0f0;
+    border:1px;
+    padding:20px;
+    color: #ffffff; /* or simply "white" */
+}
+.depression-page {
+    background-image: url('depression\ background.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #f0f0f0;
+    color: #ffffff; /* or simply "white" */
+    border:1px;
+    padding:20px;
+}
+.anxiety-page {
+    background-image: url('anxiety\ background.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #f0f0f0;
+    color: #ffffff; /* or simply "white" */
+}
+.trauma-page {
+    background-image: url('trauma\ background.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #f0f0f0;
+    border:1px;
+    padding:20px;
+    color: #ffffff; /* or simply "white" */
+}
+.ocd-page {
+    background-image: url('OCD2.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #f0f0f0;
+    border:1px;
+    padding:20px;
+    color: #ffffff; /* or simply "white" */
+}
+.adhd-page {
+    background-image: url('adhd\ background.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #f0f0f0;
+   border:1px;
+    padding:20px;
+    color: #ffffff; /* or simply "white" */
+}
+.blog1-page {
+    background-image: url('');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #f4c2c2;
+    color: #030303; /* or simply "white" */
+}
+.blog2-page {
+    background-image: url('');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    border:1px;
+    padding:20px;
+
+    background-color: #f4c2c2;
+    color: #030303; /* or simply "white" */
+}
+img mental support {
+    /* Make images responsive */
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto; /* center the image */
+    padding: 10px; 
+    border-radius: 5px; 
+  }
